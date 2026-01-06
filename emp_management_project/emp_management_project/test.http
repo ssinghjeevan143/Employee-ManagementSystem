@@ -1,0 +1,35 @@
+GET http://127.0.0.1:8080/employees
+
+###
+POST http://127.0.0.1:8080/employees
+Content-Type: application/json
+
+{
+  "name": "shyam",
+  "phone": "8947098295",
+  "email": "shyam@gmail.com"
+}
+###
+POST http://127.0.0.1:8080/employees
+Content-Type: application/json
+
+{
+  "name": "Karan",
+  "phone": "870267",
+  "email": "Karan@gmail.com"
+}
+
+###
+POST http://127.0.0.1:8080/employees
+Content-Type: application/json
+
+{
+  "name": "Ram",
+  "phone": "870267",
+  "email": "Karan@gmail.com"
+}
+
+###
+DELETE http://127.0.0.1:8080/employees/1
+
+
